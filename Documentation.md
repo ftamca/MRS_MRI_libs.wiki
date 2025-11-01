@@ -20,7 +20,7 @@ The raw data for each series (“scan”) may be separated into one or more meas
 
 For thermometry, we currently use water unsuppressed data only, because water suppression tends to distort the residual water signal. In protocols that include both water-unsupressed and water-suppressed MRS series, we typically acquire them in pairs starting with the unsuppressed series. The series name likely includes a note when water suppression is off, which you should use to separate the series.
 
-## Using jMRUI to inspect and convert data formats (Optional)
+### Using jMRUI to inspect and convert data formats (Optional)
 
 Optionally, freeware [jMRUI](http://www.jmrui.eu/) (stable version 5.2) may be used to read RDA and DCM files, quickly inspect the data, and export to MRUI format, if needed. One side benefit with jMRUI is that you can easily select and load all measurements in a series together for inspection, if the raw data files were split by measurement (you could load all measurements from all series together too, but that could get confusing with multiple measurements).
 
@@ -32,7 +32,7 @@ Optionally, freeware [jMRUI](http://www.jmrui.eu/) (stable version 5.2) may be u
 
 4. Repeat 1-3 for all MRS series. Move the resulting data files in jMRUI’s format to a convenient location for further processing with Matlab.
 
-## Using Matlab to calculate temperature
+### Using Matlab to calculate temperature
 
 This could be done in jMRUI, but Matlab is easier and more reliable for processing large amounts of data. Add [this version of MRS_MRI_libs containing Fred's modifications](https://github.com/ftamca/MRS_MRI_libs) (just the MRS_lib part is enough) to the end of your Matlab path.
 
